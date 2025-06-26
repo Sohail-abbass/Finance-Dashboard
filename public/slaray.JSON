@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Ali Raza",
+    "position": "Finance Manager",
+    "salary": 120000
+  },
+  {
+    "id": 2,
+    "name": "Sana Tariq",
+    "position": "Sales Executive",
+    "salary": 85000
+  },
+  {
+    "id": 3,
+    "name": "Umer Farooq",
+    "position": "Software Engineer",
+    "salary": 105000
+  },
+  {
+    "id": 4,
+    "name": "Mehwish Akram",
+    "position": "HR Specialist",
+    "salary": 78000
+  },
+  {
+    "id": 5,
+    "name": "Bilal Khan",
+    "position": "Branch Manager",
+    "salary": 95000
+  }
+]

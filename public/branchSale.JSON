@@ -1,0 +1,98 @@
+[
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Jan",
+    "sales": 86100,
+    "cost": 45500
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Feb",
+    "sales": 74200,
+    "cost": 38100
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Mar",
+    "sales": 107100,
+    "cost": 51600
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Apr",
+    "sales": 93000,
+    "cost": 47200
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "May",
+    "sales": 119500,
+    "cost": 60300
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Jun",
+    "sales": 101300,
+    "cost": 49800
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Jul",
+    "sales": 95500,
+    "cost": 47200
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Aug",
+    "sales": 110800,
+    "cost": 54900
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Sep",
+    "sales": 102400,
+    "cost": 50100
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Oct",
+    "sales": 115700,
+    "cost": 57800
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Nov",
+    "sales": 98000,
+    "cost": 46800
+  },
+  {
+    "branchId": "A",
+    "name": "Branch A",
+    "location": "Lahore",
+    "month": "Dec",
+    "sales": 125300,
+    "cost": 62200
+  }
+]
